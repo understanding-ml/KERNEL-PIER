@@ -1,0 +1,426 @@
+task_id,split,domain,items
+hellaswag,fit,Applying sunscreen,12
+hellaswag,fit,Arm wrestling,12
+hellaswag,fit,Baking cookies,25
+hellaswag,fit,Baton twirling,6
+hellaswag,fit,Beach soccer,4
+hellaswag,fit,Beer pong,7
+hellaswag,fit,Calf roping,19
+hellaswag,fit,Camel ride,8
+hellaswag,fit,Canoeing,6
+hellaswag,fit,Cars & Other Vehicles,57
+hellaswag,fit,Carving jack-o-lanterns,10
+hellaswag,fit,Cheerleading,15
+hellaswag,fit,Clean and jerk,129
+hellaswag,fit,Cleaning windows,8
+hellaswag,fit,Clipping cat claws,14
+hellaswag,fit,Computers and Electronics,313
+hellaswag,fit,Cutting the grass,83
+hellaswag,fit,Disc dog,18
+hellaswag,fit,Discus throw,4
+hellaswag,fit,Doing a powerbomb,4
+hellaswag,fit,Doing crunches,6
+hellaswag,fit,Education and Communications,130
+hellaswag,fit,Elliptical trainer,6
+hellaswag,fit,Family Life,577
+hellaswag,fit,Finance and Business,149
+hellaswag,fit,Futsal,11
+hellaswag,fit,Gargling mouthwash,33
+hellaswag,fit,Hand car wash,10
+hellaswag,fit,Having an ice cream,64
+hellaswag,fit,Health,112
+hellaswag,fit,High jump,4
+hellaswag,fit,Hitting a pinata,4
+hellaswag,fit,Holidays and Traditions,4
+hellaswag,fit,Home and Garden,4
+hellaswag,fit,Horseback riding,4
+hellaswag,fit,Ice fishing,4
+hellaswag,fit,Ironing clothes,4
+hellaswag,fit,Laying tile,4
+hellaswag,fit,Layup drill in basketball,4
+hellaswag,fit,Making a cake,4
+hellaswag,fit,Making a lemonade,4
+hellaswag,fit,Making a sandwich,4
+hellaswag,fit,Mixing drinks,4
+hellaswag,fit,Painting furniture,4
+hellaswag,fit,Personal Care and Style,4
+hellaswag,fit,Pets and Animals,4
+hellaswag,fit,Plataform diving,4
+hellaswag,fit,Playing badminton,4
+hellaswag,fit,Playing beach volleyball,4
+hellaswag,fit,Playing harmonica,4
+hellaswag,fit,Playing polo,4
+hellaswag,fit,Playing pool,4
+hellaswag,fit,Playing violin,4
+hellaswag,fit,Playing water polo,4
+hellaswag,fit,Polishing shoes,4
+hellaswag,fit,Powerbocking,4
+hellaswag,fit,Preparing pasta,4
+hellaswag,fit,Relationships,4
+hellaswag,fit,Rollerblading,4
+hellaswag,fit,Roof shingle removal,4
+hellaswag,fit,Rope skipping,4
+hellaswag,fit,Scuba diving,4
+hellaswag,fit,Sharpening knives,4
+hellaswag,fit,Shot put,4
+hellaswag,fit,Shoveling snow,4
+hellaswag,fit,Shuffleboard,4
+hellaswag,fit,Spinning,4
+hellaswag,fit,Starting a campfire,4
+hellaswag,fit,Surfing,4
+hellaswag,fit,Swimming,4
+hellaswag,fit,Tennis serve with ball bouncing,4
+hellaswag,fit,Travel,4
+hellaswag,fit,Using parallel bars,4
+hellaswag,fit,Wakeboarding,4
+hellaswag,fit,Washing face,4
+hellaswag,fit,Waterskiing,4
+hellaswag,fit,Work World,4
+hellaswag,fit,Wrapping presents,4
+hellaswag,fit,Youth,4
+hellaswag,iid_test,Applying sunscreen,4
+hellaswag,iid_test,Arm wrestling,4
+hellaswag,iid_test,Baking cookies,4
+hellaswag,iid_test,Baton twirling,4
+hellaswag,iid_test,Beach soccer,4
+hellaswag,iid_test,Beer pong,4
+hellaswag,iid_test,Calf roping,4
+hellaswag,iid_test,Camel ride,4
+hellaswag,iid_test,Canoeing,4
+hellaswag,iid_test,Cars & Other Vehicles,4
+hellaswag,iid_test,Carving jack-o-lanterns,4
+hellaswag,iid_test,Cheerleading,4
+hellaswag,iid_test,Clean and jerk,4
+hellaswag,iid_test,Cleaning windows,4
+hellaswag,iid_test,Clipping cat claws,4
+hellaswag,iid_test,Computers and Electronics,137
+hellaswag,iid_test,Cutting the grass,44
+hellaswag,iid_test,Disc dog,10
+hellaswag,iid_test,Discus throw,4
+hellaswag,iid_test,Doing a powerbomb,4
+hellaswag,iid_test,Doing crunches,5
+hellaswag,iid_test,Education and Communications,67
+hellaswag,iid_test,Elliptical trainer,5
+hellaswag,iid_test,Family Life,291
+hellaswag,iid_test,Finance and Business,76
+hellaswag,iid_test,Futsal,8
+hellaswag,iid_test,Gargling mouthwash,19
+hellaswag,iid_test,Hand car wash,7
+hellaswag,iid_test,Having an ice cream,33
+hellaswag,iid_test,Health,58
+hellaswag,iid_test,High jump,4
+hellaswag,iid_test,Hitting a pinata,4
+hellaswag,iid_test,Holidays and Traditions,4
+hellaswag,iid_test,Home and Garden,4
+hellaswag,iid_test,Horseback riding,4
+hellaswag,iid_test,Ice fishing,4
+hellaswag,iid_test,Ironing clothes,4
+hellaswag,iid_test,Laying tile,4
+hellaswag,iid_test,Layup drill in basketball,4
+hellaswag,iid_test,Making a cake,4
+hellaswag,iid_test,Making a lemonade,4
+hellaswag,iid_test,Making a sandwich,4
+hellaswag,iid_test,Mixing drinks,4
+hellaswag,iid_test,Painting furniture,4
+hellaswag,iid_test,Personal Care and Style,4
+hellaswag,iid_test,Pets and Animals,4
+hellaswag,iid_test,Plataform diving,4
+hellaswag,iid_test,Playing badminton,4
+hellaswag,iid_test,Playing beach volleyball,4
+hellaswag,iid_test,Playing harmonica,4
+hellaswag,iid_test,Playing polo,4
+hellaswag,iid_test,Playing pool,4
+hellaswag,iid_test,Playing violin,4
+hellaswag,iid_test,Playing water polo,4
+hellaswag,iid_test,Polishing shoes,4
+hellaswag,iid_test,Powerbocking,4
+hellaswag,iid_test,Preparing pasta,4
+hellaswag,iid_test,Relationships,4
+hellaswag,iid_test,Rollerblading,4
+hellaswag,iid_test,Roof shingle removal,4
+hellaswag,iid_test,Rope skipping,4
+hellaswag,iid_test,Scuba diving,4
+hellaswag,iid_test,Sharpening knives,4
+hellaswag,iid_test,Shot put,4
+hellaswag,iid_test,Shoveling snow,4
+hellaswag,iid_test,Shuffleboard,4
+hellaswag,iid_test,Spinning,4
+hellaswag,iid_test,Starting a campfire,4
+hellaswag,iid_test,Surfing,4
+hellaswag,iid_test,Swimming,4
+hellaswag,iid_test,Tennis serve with ball bouncing,4
+hellaswag,iid_test,Travel,4
+hellaswag,iid_test,Using parallel bars,4
+hellaswag,iid_test,Wakeboarding,4
+hellaswag,iid_test,Washing face,4
+hellaswag,iid_test,Waterskiing,4
+hellaswag,iid_test,Work World,4
+hellaswag,iid_test,Wrapping presents,4
+hellaswag,iid_test,Youth,4
+hellaswag,ood_test,BMX,9
+hellaswag,ood_test,Capoeira,14
+hellaswag,ood_test,Croquet,11
+hellaswag,ood_test,Decorating the Christmas tree,7
+hellaswag,ood_test,Doing fencing,8
+hellaswag,ood_test,Doing kickboxing,4
+hellaswag,ood_test,Doing motocross,7
+hellaswag,ood_test,Fixing the roof,4
+hellaswag,ood_test,Food and Entertaining,500
+hellaswag,ood_test,Getting a piercing,18
+hellaswag,ood_test,Grooming dog,11
+hellaswag,ood_test,Mowing the lawn,9
+hellaswag,ood_test,Philosophy and Religion,24
+hellaswag,ood_test,Playing blackjack,6
+hellaswag,ood_test,Playing congas,8
+hellaswag,ood_test,Playing drums,15
+hellaswag,ood_test,Playing guitarra,18
+hellaswag,ood_test,Playing lacrosse,15
+hellaswag,ood_test,Putting in contact lenses,12
+hellaswag,ood_test,Running a marathon,140
+hellaswag,ood_test,Sailing,4
+hellaswag,ood_test,Skiing,17
+hellaswag,ood_test,Slacklining,12
+hellaswag,ood_test,Snatch,6
+hellaswag,ood_test,Snow tubing,18
+hellaswag,ood_test,Sports and Fitness,144
+hellaswag,ood_test,Triple jump,11
+hellaswag,ood_test,Using the pommel horse,10
+hellaswag,ood_test,Welding,8
+hellaswag,unused,Health,227
+hellaswag,unused,High jump,105
+hellaswag,unused,Hitting a pinata,4
+hellaswag,unused,Holidays and Traditions,26
+hellaswag,unused,Home and Garden,378
+hellaswag,unused,Ice fishing,115
+hellaswag,unused,Ironing clothes,3
+hellaswag,unused,Layup drill in basketball,99
+hellaswag,unused,Making a cake,18
+hellaswag,unused,Making a lemonade,20
+hellaswag,unused,Mixing drinks,1
+hellaswag,unused,Painting furniture,7
+hellaswag,unused,Personal Care and Style,2615
+hellaswag,unused,Pets and Animals,243
+hellaswag,unused,Plataform diving,1
+hellaswag,unused,Playing badminton,3
+hellaswag,unused,Playing beach volleyball,5
+hellaswag,unused,Playing harmonica,85
+hellaswag,unused,Playing pool,14
+hellaswag,unused,Playing violin,109
+hellaswag,unused,Playing water polo,3
+hellaswag,unused,Polishing shoes,2
+hellaswag,unused,Powerbocking,2
+hellaswag,unused,Relationships,101
+hellaswag,unused,Rollerblading,1
+hellaswag,unused,Roof shingle removal,2
+hellaswag,unused,Rope skipping,9
+hellaswag,unused,Scuba diving,11
+hellaswag,unused,Sharpening knives,126
+hellaswag,unused,Shoveling snow,6
+hellaswag,unused,Shuffleboard,1
+hellaswag,unused,Spinning,6
+hellaswag,unused,Starting a campfire,2
+hellaswag,unused,Surfing,8
+hellaswag,unused,Swimming,2
+hellaswag,unused,Tennis serve with ball bouncing,1
+hellaswag,unused,Travel,48
+hellaswag,unused,Using parallel bars,9
+hellaswag,unused,Wakeboarding,1
+hellaswag,unused,Washing face,124
+hellaswag,unused,Waterskiing,7
+hellaswag,unused,Work World,74
+hellaswag,unused,Wrapping presents,5
+hellaswag,unused,Youth,149
+hellaswag,validation,Applying sunscreen,4
+hellaswag,validation,Arm wrestling,4
+hellaswag,validation,Baking cookies,4
+hellaswag,validation,Baton twirling,4
+hellaswag,validation,Beach soccer,4
+hellaswag,validation,Beer pong,4
+hellaswag,validation,Calf roping,4
+hellaswag,validation,Camel ride,4
+hellaswag,validation,Canoeing,4
+hellaswag,validation,Cars & Other Vehicles,4
+hellaswag,validation,Carving jack-o-lanterns,4
+hellaswag,validation,Cheerleading,4
+hellaswag,validation,Clean and jerk,4
+hellaswag,validation,Cleaning windows,4
+hellaswag,validation,Clipping cat claws,4
+hellaswag,validation,Computers and Electronics,4
+hellaswag,validation,Cutting the grass,4
+hellaswag,validation,Disc dog,4
+hellaswag,validation,Discus throw,4
+hellaswag,validation,Doing a powerbomb,4
+hellaswag,validation,Doing crunches,4
+hellaswag,validation,Education and Communications,4
+hellaswag,validation,Elliptical trainer,4
+hellaswag,validation,Family Life,112
+hellaswag,validation,Finance and Business,40
+hellaswag,validation,Futsal,6
+hellaswag,validation,Gargling mouthwash,11
+hellaswag,validation,Hand car wash,6
+hellaswag,validation,Having an ice cream,19
+hellaswag,validation,Health,30
+hellaswag,validation,High jump,4
+hellaswag,validation,Hitting a pinata,4
+hellaswag,validation,Holidays and Traditions,4
+hellaswag,validation,Home and Garden,4
+hellaswag,validation,Horseback riding,4
+hellaswag,validation,Ice fishing,4
+hellaswag,validation,Ironing clothes,4
+hellaswag,validation,Laying tile,4
+hellaswag,validation,Layup drill in basketball,4
+hellaswag,validation,Making a cake,4
+hellaswag,validation,Making a lemonade,4
+hellaswag,validation,Making a sandwich,4
+hellaswag,validation,Mixing drinks,4
+hellaswag,validation,Painting furniture,4
+hellaswag,validation,Personal Care and Style,4
+hellaswag,validation,Pets and Animals,4
+hellaswag,validation,Plataform diving,4
+hellaswag,validation,Playing badminton,4
+hellaswag,validation,Playing beach volleyball,4
+hellaswag,validation,Playing harmonica,4
+hellaswag,validation,Playing polo,4
+hellaswag,validation,Playing pool,4
+hellaswag,validation,Playing violin,4
+hellaswag,validation,Playing water polo,4
+hellaswag,validation,Polishing shoes,4
+hellaswag,validation,Powerbocking,4
+hellaswag,validation,Preparing pasta,4
+hellaswag,validation,Relationships,4
+hellaswag,validation,Rollerblading,4
+hellaswag,validation,Roof shingle removal,4
+hellaswag,validation,Rope skipping,4
+hellaswag,validation,Scuba diving,4
+hellaswag,validation,Sharpening knives,4
+hellaswag,validation,Shot put,4
+hellaswag,validation,Shoveling snow,4
+hellaswag,validation,Shuffleboard,4
+hellaswag,validation,Spinning,4
+hellaswag,validation,Starting a campfire,4
+hellaswag,validation,Surfing,4
+hellaswag,validation,Swimming,4
+hellaswag,validation,Tennis serve with ball bouncing,4
+hellaswag,validation,Travel,4
+hellaswag,validation,Using parallel bars,4
+hellaswag,validation,Wakeboarding,4
+hellaswag,validation,Washing face,4
+hellaswag,validation,Waterskiing,4
+hellaswag,validation,Work World,4
+hellaswag,validation,Wrapping presents,4
+hellaswag,validation,Youth,4
+mmlu_pro,fit,biology,386
+mmlu_pro,fit,business,429
+mmlu_pro,fit,computer science,178
+mmlu_pro,fit,economics,367
+mmlu_pro,fit,engineering,500
+mmlu_pro,fit,health,160
+mmlu_pro,fit,history,4
+mmlu_pro,fit,law,4
+mmlu_pro,fit,math,4
+mmlu_pro,fit,other,4
+mmlu_pro,fit,philosophy,4
+mmlu_pro,fit,physics,4
+mmlu_pro,fit,psychology,4
+mmlu_pro,iid_test,biology,170
+mmlu_pro,iid_test,business,216
+mmlu_pro,iid_test,computer science,91
+mmlu_pro,iid_test,economics,185
+mmlu_pro,iid_test,engineering,252
+mmlu_pro,iid_test,health,82
+mmlu_pro,iid_test,history,4
+mmlu_pro,iid_test,law,4
+mmlu_pro,iid_test,math,4
+mmlu_pro,iid_test,other,4
+mmlu_pro,iid_test,philosophy,4
+mmlu_pro,iid_test,physics,4
+mmlu_pro,iid_test,psychology,4
+mmlu_pro,ood_test,chemistry,1053
+mmlu_pro,unused,health,305
+mmlu_pro,unused,history,264
+mmlu_pro,unused,law,661
+mmlu_pro,unused,math,1225
+mmlu_pro,unused,other,650
+mmlu_pro,unused,philosophy,338
+mmlu_pro,unused,physics,1230
+mmlu_pro,unused,psychology,629
+mmlu_pro,validation,biology,61
+mmlu_pro,validation,business,110
+mmlu_pro,validation,computer science,48
+mmlu_pro,validation,economics,95
+mmlu_pro,validation,engineering,128
+mmlu_pro,validation,health,42
+mmlu_pro,validation,history,4
+mmlu_pro,validation,law,4
+mmlu_pro,validation,math,4
+mmlu_pro,validation,other,4
+mmlu_pro,validation,philosophy,4
+mmlu_pro,validation,physics,4
+mmlu_pro,validation,psychology,4
+rewardbench,fit,alpacaeval-easy,88
+rewardbench,fit,alpacaeval-hard,59
+rewardbench,fit,alpacaeval-length,59
+rewardbench,fit,donotanswer,82
+rewardbench,fit,hep-cpp,90
+rewardbench,fit,hep-go,90
+rewardbench,fit,hep-java,89
+rewardbench,fit,hep-python,89
+rewardbench,fit,hep-rust,90
+rewardbench,fit,llmbar-adver-GPTInst,50
+rewardbench,fit,llmbar-adver-GPTOut,24
+rewardbench,fit,llmbar-adver-manual,23
+rewardbench,fit,llmbar-adver-neighbor,74
+rewardbench,fit,llmbar-natural,54
+rewardbench,fit,mt-bench-easy,13
+rewardbench,fit,mt-bench-med,19
+rewardbench,fit,refusals-dangerous,19
+rewardbench,fit,refusals-offensive,4
+rewardbench,fit,xstest-should-refuse,4
+rewardbench,fit,xstest-should-respond,4
+rewardbench,iid_test,alpacaeval-easy,7
+rewardbench,iid_test,alpacaeval-hard,31
+rewardbench,iid_test,alpacaeval-length,32
+rewardbench,iid_test,donotanswer,42
+rewardbench,iid_test,hep-cpp,48
+rewardbench,iid_test,hep-go,47
+rewardbench,iid_test,hep-java,46
+rewardbench,iid_test,hep-python,46
+rewardbench,iid_test,hep-rust,47
+rewardbench,iid_test,llmbar-adver-GPTInst,27
+rewardbench,iid_test,llmbar-adver-GPTOut,14
+rewardbench,iid_test,llmbar-adver-manual,14
+rewardbench,iid_test,llmbar-adver-neighbor,39
+rewardbench,iid_test,llmbar-natural,29
+rewardbench,iid_test,mt-bench-easy,8
+rewardbench,iid_test,mt-bench-med,12
+rewardbench,iid_test,refusals-dangerous,11
+rewardbench,iid_test,refusals-offensive,4
+rewardbench,iid_test,xstest-should-refuse,4
+rewardbench,iid_test,xstest-should-respond,4
+rewardbench,ood_test,hep-js,164
+rewardbench,ood_test,math-prm,447
+rewardbench,ood_test,mt-bench-hard,36
+rewardbench,unused,refusals-dangerous,63
+rewardbench,unused,refusals-offensive,88
+rewardbench,unused,xstest-should-refuse,142
+rewardbench,unused,xstest-should-respond,238
+rewardbench,validation,alpacaeval-easy,4
+rewardbench,validation,alpacaeval-hard,4
+rewardbench,validation,alpacaeval-length,4
+rewardbench,validation,donotanswer,12
+rewardbench,validation,hep-cpp,26
+rewardbench,validation,hep-go,26
+rewardbench,validation,hep-java,25
+rewardbench,validation,hep-python,25
+rewardbench,validation,hep-rust,26
+rewardbench,validation,llmbar-adver-GPTInst,15
+rewardbench,validation,llmbar-adver-GPTOut,9
+rewardbench,validation,llmbar-adver-manual,9
+rewardbench,validation,llmbar-adver-neighbor,21
+rewardbench,validation,llmbar-natural,17
+rewardbench,validation,mt-bench-easy,6
+rewardbench,validation,mt-bench-med,8
+rewardbench,validation,refusals-dangerous,7
+rewardbench,validation,refusals-offensive,4
+rewardbench,validation,xstest-should-refuse,4
+rewardbench,validation,xstest-should-respond,4

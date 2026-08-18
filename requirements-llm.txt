@@ -1,0 +1,23 @@
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.14.1
+cvxpy==1.6.0
+scikit-learn==1.5.2
+pyarrow==21.0.0
+torch==2.7.1
+torchvision==0.22.1
+transformers @ git+https://github.com/huggingface/transformers.git@c7ad72879438c7d83955394312cea9f437e9f43b
+accelerate==1.14.0
+datasets==5.0.0
+huggingface-hub==1.24.0
+tokenizers==0.22.2
+safetensors==0.8.0
+Pillow==12.3.0
+sentencepiece==0.2.0
+protobuf==5.28.3
+matplotlib==3.9.2
+seaborn==0.13.2
+jupyterlab==4.3.0
+nbformat==5.10.4
+pytest==8.3.3
+flake8==7.1.1

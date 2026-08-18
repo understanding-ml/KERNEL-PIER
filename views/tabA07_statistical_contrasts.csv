@@ -1,0 +1,143 @@
+contrast_id,hypothesis,contrast,audit_cell,q,budget_cap,estimate,ci_lower,ci_upper,paired_items,paired_clusters,better,tied,worse,sampling_unit,adapter,condition
+C1,H1,KRR - Convex (native),Qwen--Qwen3.5-9B__hellaswag,3,native,-0.010110294613082488,-0.010110294613082488,-0.010110294613082488,1024.0,1024,589.0,0.0,435.0,item_cluster,,
+C1,H1,KRR - Convex (native),Qwen--Qwen3.5-9B__mmlu_pro,3,native,-0.017123218683754347,-0.017123218683754347,-0.017123218683754347,1024.0,1024,639.0,0.0,385.0,item_cluster,,
+C1,H1,KRR - Convex (native),Qwen--Qwen3.5-9B__rewardbench,3,native,-0.0041752330418346525,-0.0041752330418346525,-0.0041752330418346525,512.0,511,302.0,0.0,209.0,item_cluster,,
+C1,H1,KRR - Convex (native),google--gemma-4-12B-it__hellaswag,3,native,-0.09644549567527226,-0.09644549567527226,-0.09644549567527226,1024.0,1024,793.0,4.0,227.0,item_cluster,,
+C1,H1,KRR - Convex (native),google--gemma-4-12B-it__mmlu_pro,3,native,-0.05307460364890532,-0.05307460364890532,-0.05307460364890532,1024.0,1024,701.0,2.0,321.0,item_cluster,,
+C1,H1,KRR - Convex (native),google--gemma-4-12B-it__rewardbench,3,native,-0.009485560794960818,-0.009485560794960818,-0.009485560794960818,512.0,511,304.0,47.0,160.0,item_cluster,,
+C1,H1,KRR - Convex (native),ibm-granite--granite-3.3-8b-instruct__hellaswag,3,native,-0.01331167577610006,-0.01331167577610006,-0.01331167577610006,1024.0,1024,598.0,0.0,426.0,item_cluster,,
+C1,H1,KRR - Convex (native),ibm-granite--granite-3.3-8b-instruct__mmlu_pro,3,native,-0.016546594360298338,-0.016546594360298338,-0.016546594360298338,1024.0,1024,610.0,0.0,414.0,item_cluster,,
+C1,H1,KRR - Convex (native),ibm-granite--granite-3.3-8b-instruct__rewardbench,3,native,0.0005935516540809457,0.0005935516540809457,0.0005935516540809457,512.0,511,233.0,0.0,278.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,Qwen--Qwen3.5-9B__hellaswag,2,1024,0.0020429689329954986,0.0020429689329954986,0.0020429689329954986,1024.0,1024,492.0,0.0,532.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,Qwen--Qwen3.5-9B__hellaswag,2,16384,-0.0002743672891974869,-0.0002743672891974869,-0.0002743672891974869,1024.0,1024,513.0,0.0,511.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,Qwen--Qwen3.5-9B__hellaswag,2,262144,-0.0003251097986197767,-0.0003251097986197767,-0.0003251097986197767,1024.0,1024,511.0,0.0,513.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,Qwen--Qwen3.5-9B__hellaswag,3,1024,-0.0073553171130181965,-0.0073553171130181965,-0.0073553171130181965,1024.0,1024,541.0,0.0,483.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,Qwen--Qwen3.5-9B__hellaswag,3,16384,-0.007736102553927538,-0.007736102553927538,-0.007736102553927538,1024.0,1024,560.0,0.0,464.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,Qwen--Qwen3.5-9B__hellaswag,3,262144,-0.007736102553927538,-0.007736102553927538,-0.007736102553927538,1024.0,1024,560.0,0.0,464.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,Qwen--Qwen3.5-9B__mmlu_pro,2,1024,0.010464351504240963,0.010464351504240963,0.010464351504240963,1024.0,1024,546.0,0.0,478.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,Qwen--Qwen3.5-9B__mmlu_pro,2,16384,-0.01769394717664633,-0.01769394717664633,-0.01769394717664633,1024.0,1024,614.0,0.0,410.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,Qwen--Qwen3.5-9B__mmlu_pro,2,262144,-0.01769394717664633,-0.01769394717664633,-0.01769394717664633,1024.0,1024,614.0,0.0,410.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,Qwen--Qwen3.5-9B__mmlu_pro,3,1024,0.009810761571848936,0.009810761571848936,0.009810761571848936,1024.0,1024,473.0,0.0,551.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,Qwen--Qwen3.5-9B__mmlu_pro,3,16384,-0.015237497159569603,-0.015237497159569603,-0.015237497159569603,1024.0,1024,644.0,1.0,379.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,Qwen--Qwen3.5-9B__mmlu_pro,3,262144,-0.015237497159569603,-0.015237497159569603,-0.015237497159569603,1024.0,1024,644.0,1.0,379.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,Qwen--Qwen3.5-9B__rewardbench,2,1024,-0.0028037332040755265,-0.0028037332040755265,-0.0028037332040755265,512.0,511,266.0,0.0,245.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,Qwen--Qwen3.5-9B__rewardbench,2,16384,-0.0028037332040755265,-0.0028037332040755265,-0.0028037332040755265,512.0,511,266.0,0.0,245.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,Qwen--Qwen3.5-9B__rewardbench,2,262144,-0.0028037332040755265,-0.0028037332040755265,-0.0028037332040755265,512.0,511,266.0,0.0,245.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,Qwen--Qwen3.5-9B__rewardbench,3,1024,-0.004821919110217408,-0.004821919110217408,-0.004821919110217408,512.0,511,277.0,0.0,234.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,Qwen--Qwen3.5-9B__rewardbench,3,16384,-0.004821919110217408,-0.004821919110217408,-0.004821919110217408,512.0,511,277.0,0.0,234.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,Qwen--Qwen3.5-9B__rewardbench,3,262144,-0.004821919110217408,-0.004821919110217408,-0.004821919110217408,512.0,511,277.0,0.0,234.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,google--gemma-4-12B-it__hellaswag,2,1024,-0.08077860744725986,-0.08077860744725986,-0.08077860744725986,1024.0,1024,798.0,3.0,223.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,google--gemma-4-12B-it__hellaswag,2,16384,-0.08435990152987241,-0.08435990152987241,-0.08435990152987241,1024.0,1024,789.0,1.0,234.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,google--gemma-4-12B-it__hellaswag,2,262144,-0.08435990152987241,-0.08435990152987241,-0.08435990152987241,1024.0,1024,789.0,1.0,234.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,google--gemma-4-12B-it__hellaswag,3,1024,-0.08240772305217614,-0.08240772305217614,-0.08240772305217614,1024.0,1024,806.0,0.0,218.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,google--gemma-4-12B-it__hellaswag,3,16384,-0.08377993701066239,-0.08377993701066239,-0.08377993701066239,1024.0,1024,798.0,0.0,226.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,google--gemma-4-12B-it__hellaswag,3,262144,-0.08427315081011005,-0.08427315081011005,-0.08427315081011005,1024.0,1024,797.0,0.0,227.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,google--gemma-4-12B-it__mmlu_pro,2,1024,-0.01969737986122377,-0.01969737986122377,-0.01969737986122377,1024.0,1024,618.0,0.0,406.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,google--gemma-4-12B-it__mmlu_pro,2,16384,-0.026721818643662066,-0.026721818643662066,-0.026721818643662066,1024.0,1024,678.0,0.0,346.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,google--gemma-4-12B-it__mmlu_pro,2,262144,-0.026721818643662066,-0.026721818643662066,-0.026721818643662066,1024.0,1024,678.0,0.0,346.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,google--gemma-4-12B-it__mmlu_pro,3,1024,-0.006195070076457964,-0.006195070076457964,-0.006195070076457964,1024.0,1024,589.0,0.0,435.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,google--gemma-4-12B-it__mmlu_pro,3,16384,-0.04713647713436483,-0.04713647713436483,-0.04713647713436483,1024.0,1024,690.0,2.0,332.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,google--gemma-4-12B-it__mmlu_pro,3,262144,-0.04713647713436483,-0.04713647713436483,-0.04713647713436483,1024.0,1024,690.0,2.0,332.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,google--gemma-4-12B-it__rewardbench,2,1024,-0.0034365542644639807,-0.0034365542644639807,-0.0034365542644639807,512.0,511,299.0,45.0,167.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,google--gemma-4-12B-it__rewardbench,2,16384,-0.0034365542644639807,-0.0034365542644639807,-0.0034365542644639807,512.0,511,299.0,45.0,167.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,google--gemma-4-12B-it__rewardbench,2,262144,-0.0034365542644639807,-0.0034365542644639807,-0.0034365542644639807,512.0,511,299.0,45.0,167.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,google--gemma-4-12B-it__rewardbench,3,1024,-0.01677621169893044,-0.01677621169893044,-0.01677621169893044,512.0,511,321.0,41.0,149.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,google--gemma-4-12B-it__rewardbench,3,16384,-0.01628081648189889,-0.01628081648189889,-0.01628081648189889,512.0,511,319.0,42.0,150.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,google--gemma-4-12B-it__rewardbench,3,262144,-0.01628081648189889,-0.01628081648189889,-0.01628081648189889,512.0,511,319.0,42.0,150.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,ibm-granite--granite-3.3-8b-instruct__hellaswag,2,1024,-0.011409735539612496,-0.011409735539612496,-0.011409735539612496,1024.0,1024,562.0,0.0,462.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,ibm-granite--granite-3.3-8b-instruct__hellaswag,2,16384,-0.0061488882111218526,-0.0061488882111218526,-0.0061488882111218526,1024.0,1024,505.0,0.0,519.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,ibm-granite--granite-3.3-8b-instruct__hellaswag,2,262144,-0.0061488882111218526,-0.0061488882111218526,-0.0061488882111218526,1024.0,1024,505.0,0.0,519.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,ibm-granite--granite-3.3-8b-instruct__hellaswag,3,1024,-0.00935186293481597,-0.00935186293481597,-0.00935186293481597,1024.0,1024,518.0,0.0,506.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,ibm-granite--granite-3.3-8b-instruct__hellaswag,3,16384,-0.010092559186492125,-0.010092559186492125,-0.010092559186492125,1024.0,1024,578.0,0.0,446.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,ibm-granite--granite-3.3-8b-instruct__hellaswag,3,262144,-0.0020848056405355533,-0.0020848056405355533,-0.0020848056405355533,1024.0,1024,513.0,0.0,511.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,ibm-granite--granite-3.3-8b-instruct__mmlu_pro,2,1024,-0.0007043876688648865,-0.0007043876688648865,-0.0007043876688648865,1024.0,1024,588.0,0.0,436.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,ibm-granite--granite-3.3-8b-instruct__mmlu_pro,2,16384,-0.006672483473926643,-0.006672483473926643,-0.006672483473926643,1024.0,1024,639.0,0.0,385.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,ibm-granite--granite-3.3-8b-instruct__mmlu_pro,2,262144,-0.006672483473926643,-0.006672483473926643,-0.006672483473926643,1024.0,1024,639.0,0.0,385.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,ibm-granite--granite-3.3-8b-instruct__mmlu_pro,3,1024,0.013507106573288599,0.013507106573288599,0.013507106573288599,1024.0,1024,531.0,0.0,493.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,ibm-granite--granite-3.3-8b-instruct__mmlu_pro,3,16384,0.0027018451949796744,0.0027018451949796744,0.0027018451949796744,1024.0,1024,640.0,0.0,384.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,ibm-granite--granite-3.3-8b-instruct__mmlu_pro,3,262144,-0.0008350998349933376,-0.0008350998349933376,-0.0008350998349933376,1024.0,1024,651.0,0.0,373.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,ibm-granite--granite-3.3-8b-instruct__rewardbench,2,1024,-0.00165335318013333,-0.00165335318013333,-0.00165335318013333,512.0,511,254.0,0.0,257.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,ibm-granite--granite-3.3-8b-instruct__rewardbench,2,16384,-0.00165335318013333,-0.00165335318013333,-0.00165335318013333,512.0,511,254.0,0.0,257.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,ibm-granite--granite-3.3-8b-instruct__rewardbench,2,262144,-0.00165335318013333,-0.00165335318013333,-0.00165335318013333,512.0,511,254.0,0.0,257.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,ibm-granite--granite-3.3-8b-instruct__rewardbench,3,1024,0.0021413433853958415,0.0021413433853958415,0.0021413433853958415,512.0,511,232.0,0.0,279.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,ibm-granite--granite-3.3-8b-instruct__rewardbench,3,16384,0.0021413433853958415,0.0021413433853958415,0.0021413433853958415,512.0,511,232.0,0.0,279.0,item_cluster,,
+C2,H5,budget-matched KRR - Convex,ibm-granite--granite-3.3-8b-instruct__rewardbench,3,262144,0.0021413433853958415,0.0021413433853958415,0.0021413433853958415,512.0,511,232.0,0.0,279.0,item_cluster,,
+C3,H3,controlled state - correct state,pooled_fixed_cells,3,,0.0068887303996936705,0.0068887303996936705,0.0068887303996936705,7680.0,7677,3162.0,4.0,4511.0,item_cluster,convex,neutral
+C3,H3,controlled state - correct state,pooled_fixed_cells,3,,0.012181198271655511,0.012181198271655511,0.012181198271655511,15360.0,15354,6289.0,3.0,9062.0,item_cluster,convex,other_target
+C3b,H3,donor-state prediction - correct-state prediction to donor target,pooled_fixed_cells,3,,-0.012181198271655511,-0.012181198271655511,-0.012181198271655511,15360.0,15354,9062.0,3.0,6289.0,item_cluster,convex,donor_target_tv_change
+C3,H3,controlled state - correct state,pooled_fixed_cells,3,,0.06106203955456324,0.06106203955456324,0.06106203955456324,7680.0,7677,2648.0,4.0,5025.0,item_cluster,convex,row_shuffled_refit
+C3,H3,controlled state - correct state,pooled_fixed_cells,3,,0.33976191887029017,0.33976191887029017,0.33976191887029017,7680.0,7677,1766.0,0.0,5911.0,item_cluster,krr,neutral
+C3,H3,controlled state - correct state,pooled_fixed_cells,3,,0.03052539560711036,0.03052539560711036,0.03052539560711036,15360.0,15354,5332.0,2.0,10020.0,item_cluster,krr,other_target
+C3b,H3,donor-state prediction - correct-state prediction to donor target,pooled_fixed_cells,3,,-0.03052539560711036,-0.03052539560711036,-0.03052539560711036,15360.0,15354,10020.0,2.0,5332.0,item_cluster,krr,donor_target_tv_change
+C3,H3,controlled state - correct state,pooled_fixed_cells,3,,0.3506256374578315,0.3506256374578315,0.3506256374578315,7680.0,7677,1699.0,2.0,5976.0,item_cluster,krr,row_shuffled_refit
+C3,H3,controlled state - correct state,pooled_fixed_cells,3,,0.3368757116640685,0.3368757116640685,0.3368757116640685,7680.0,7677,1862.0,0.0,5815.0,item_cluster,mlp,neutral
+C3,H3,controlled state - correct state,pooled_fixed_cells,3,,0.027381360479294382,0.027381360479294382,0.027381360479294382,15360.0,15354,5685.0,1.0,9668.0,item_cluster,mlp,other_target
+C3b,H3,donor-state prediction - correct-state prediction to donor target,pooled_fixed_cells,3,,-0.027381360479294382,-0.027381360479294382,-0.027381360479294382,15360.0,15354,9668.0,1.0,5685.0,item_cluster,mlp,donor_target_tv_change
+C3,H3,controlled state - correct state,pooled_fixed_cells,3,,0.34003008146413033,0.34003008146413033,0.34003008146413033,7680.0,7677,1789.0,0.0,5888.0,item_cluster,mlp,row_shuffled_refit
+C3,H3,controlled state - correct state,pooled_fixed_cells,3,,0.33856483594189346,0.33856483594189346,0.33856483594189346,7680.0,7677,1771.0,0.0,5906.0,item_cluster,rff,neutral
+C3,H3,controlled state - correct state,pooled_fixed_cells,3,,0.029307520229581628,0.029307520229581628,0.029307520229581628,15360.0,15354,5407.0,2.0,9945.0,item_cluster,rff,other_target
+C3b,H3,donor-state prediction - correct-state prediction to donor target,pooled_fixed_cells,3,,-0.029307520229581628,-0.029307520229581628,-0.029307520229581628,15360.0,15354,9945.0,2.0,5407.0,item_cluster,rff,donor_target_tv_change
+C3,H3,controlled state - correct state,pooled_fixed_cells,3,,0.3497157662365753,0.3497157662365753,0.3497157662365753,7680.0,7677,1694.0,0.0,5983.0,item_cluster,rff,row_shuffled_refit
+C4,H7,row_shuffled peers - actual peers,Qwen--Qwen3.5-9B__hellaswag,3,,0.42799702831507996,0.42799702831507996,0.42799702831507996,1024.0,1024,143.0,0.0,881.0,item_cluster,krr,row_shuffled
+C4,H7,channel_permuted peers - actual peers,Qwen--Qwen3.5-9B__hellaswag,3,,0.2916295301504153,0.2916295301504153,0.2916295301504153,1024.0,1024,219.0,0.0,805.0,item_cluster,krr,channel_permuted
+C4,H7,row_shuffled peers - actual peers,Qwen--Qwen3.5-9B__hellaswag,3,,0.43786343953358003,0.43786343953358003,0.43786343953358003,1024.0,1024,136.0,0.0,888.0,item_cluster,rff,row_shuffled
+C4,H7,channel_permuted peers - actual peers,Qwen--Qwen3.5-9B__hellaswag,3,,0.3098794276669,0.3098794276669,0.3098794276669,1024.0,1024,185.0,0.0,839.0,item_cluster,rff,channel_permuted
+C4,H7,row_shuffled peers - actual peers,Qwen--Qwen3.5-9B__mmlu_pro,3,,0.28207120657515794,0.28207120657515794,0.28207120657515794,1024.0,1024,265.0,0.0,759.0,item_cluster,krr,row_shuffled
+C4,H7,channel_permuted peers - actual peers,Qwen--Qwen3.5-9B__mmlu_pro,3,,0.2874657586581841,0.2874657586581841,0.2874657586581841,1024.0,1024,258.0,0.0,766.0,item_cluster,krr,channel_permuted
+C4,H7,row_shuffled peers - actual peers,Qwen--Qwen3.5-9B__mmlu_pro,3,,0.275344350303799,0.275344350303799,0.275344350303799,1024.0,1024,271.0,0.0,753.0,item_cluster,rff,row_shuffled
+C4,H7,channel_permuted peers - actual peers,Qwen--Qwen3.5-9B__mmlu_pro,3,,0.2745540113209519,0.2745540113209519,0.2745540113209519,1024.0,1024,271.0,0.0,753.0,item_cluster,rff,channel_permuted
+C4,H7,row_shuffled peers - actual peers,Qwen--Qwen3.5-9B__rewardbench,3,,0.2518445185765787,0.2518445185765787,0.2518445185765787,512.0,511,112.0,0.0,399.0,item_cluster,krr,row_shuffled
+C4,H7,channel_permuted peers - actual peers,Qwen--Qwen3.5-9B__rewardbench,3,,0.0,0.0,0.0,512.0,511,0.0,511.0,0.0,item_cluster,krr,channel_permuted
+C4,H7,row_shuffled peers - actual peers,Qwen--Qwen3.5-9B__rewardbench,3,,0.2405868258544624,0.2405868258544624,0.2405868258544624,512.0,511,115.0,0.0,396.0,item_cluster,rff,row_shuffled
+C4,H7,channel_permuted peers - actual peers,Qwen--Qwen3.5-9B__rewardbench,3,,0.0,0.0,0.0,512.0,511,0.0,511.0,0.0,item_cluster,rff,channel_permuted
+C4,H7,row_shuffled peers - actual peers,google--gemma-4-12B-it__hellaswag,3,,0.5486935631594922,0.5486935631594922,0.5486935631594922,1024.0,1024,149.0,0.0,875.0,item_cluster,krr,row_shuffled
+C4,H7,channel_permuted peers - actual peers,google--gemma-4-12B-it__hellaswag,3,,0.3751415452484906,0.3751415452484906,0.3751415452484906,1024.0,1024,197.0,20.0,807.0,item_cluster,krr,channel_permuted
+C4,H7,row_shuffled peers - actual peers,google--gemma-4-12B-it__hellaswag,3,,0.539093718048398,0.539093718048398,0.539093718048398,1024.0,1024,177.0,55.0,792.0,item_cluster,rff,row_shuffled
+C4,H7,channel_permuted peers - actual peers,google--gemma-4-12B-it__hellaswag,3,,0.355113248217682,0.355113248217682,0.355113248217682,1024.0,1024,185.0,48.0,791.0,item_cluster,rff,channel_permuted
+C4,H7,row_shuffled peers - actual peers,google--gemma-4-12B-it__mmlu_pro,3,,0.2521400694290067,0.2521400694290067,0.2521400694290067,1024.0,1024,297.0,0.0,727.0,item_cluster,krr,row_shuffled
+C4,H7,channel_permuted peers - actual peers,google--gemma-4-12B-it__mmlu_pro,3,,0.2523722979794661,0.2523722979794661,0.2523722979794661,1024.0,1024,300.0,0.0,724.0,item_cluster,krr,channel_permuted
+C4,H7,row_shuffled peers - actual peers,google--gemma-4-12B-it__mmlu_pro,3,,0.24590349860999397,0.24590349860999397,0.24590349860999397,1024.0,1024,329.0,0.0,695.0,item_cluster,rff,row_shuffled
+C4,H7,channel_permuted peers - actual peers,google--gemma-4-12B-it__mmlu_pro,3,,0.24528540464199636,0.24528540464199636,0.24528540464199636,1024.0,1024,329.0,0.0,695.0,item_cluster,rff,channel_permuted
+C4,H7,row_shuffled peers - actual peers,google--gemma-4-12B-it__rewardbench,3,,0.3487871741606641,0.3487871741606641,0.3487871741606641,512.0,511,83.0,0.0,428.0,item_cluster,krr,row_shuffled
+C4,H7,channel_permuted peers - actual peers,google--gemma-4-12B-it__rewardbench,3,,0.0,0.0,0.0,512.0,511,0.0,511.0,0.0,item_cluster,krr,channel_permuted
+C4,H7,row_shuffled peers - actual peers,google--gemma-4-12B-it__rewardbench,3,,0.387388873252672,0.387388873252672,0.387388873252672,512.0,511,102.0,88.0,321.0,item_cluster,rff,row_shuffled
+C4,H7,channel_permuted peers - actual peers,google--gemma-4-12B-it__rewardbench,3,,0.0,0.0,0.0,512.0,511,0.0,511.0,0.0,item_cluster,rff,channel_permuted
+C4,H7,row_shuffled peers - actual peers,ibm-granite--granite-3.3-8b-instruct__hellaswag,3,,0.4077113474316004,0.4077113474316004,0.4077113474316004,1024.0,1024,206.0,0.0,818.0,item_cluster,krr,row_shuffled
+C4,H7,channel_permuted peers - actual peers,ibm-granite--granite-3.3-8b-instruct__hellaswag,3,,0.28292004301574913,0.28292004301574913,0.28292004301574913,1024.0,1024,283.0,1.0,740.0,item_cluster,krr,channel_permuted
+C4,H7,row_shuffled peers - actual peers,ibm-granite--granite-3.3-8b-instruct__hellaswag,3,,0.4046247248137127,0.4046247248137127,0.4046247248137127,1024.0,1024,260.0,0.0,764.0,item_cluster,rff,row_shuffled
+C4,H7,channel_permuted peers - actual peers,ibm-granite--granite-3.3-8b-instruct__hellaswag,3,,0.24476892189920643,0.24476892189920643,0.24476892189920643,1024.0,1024,353.0,0.0,671.0,item_cluster,rff,channel_permuted
+C4,H7,row_shuffled peers - actual peers,ibm-granite--granite-3.3-8b-instruct__mmlu_pro,3,,0.26059330452389723,0.26059330452389723,0.26059330452389723,1024.0,1024,329.0,0.0,695.0,item_cluster,krr,row_shuffled
+C4,H7,channel_permuted peers - actual peers,ibm-granite--granite-3.3-8b-instruct__mmlu_pro,3,,0.25933367062124896,0.25933367062124896,0.25933367062124896,1024.0,1024,323.0,0.0,701.0,item_cluster,krr,channel_permuted
+C4,H7,row_shuffled peers - actual peers,ibm-granite--granite-3.3-8b-instruct__mmlu_pro,3,,0.2528284050733848,0.2528284050733848,0.2528284050733848,1024.0,1024,342.0,0.0,682.0,item_cluster,rff,row_shuffled
+C4,H7,channel_permuted peers - actual peers,ibm-granite--granite-3.3-8b-instruct__mmlu_pro,3,,0.2512084225471252,0.2512084225471252,0.2512084225471252,1024.0,1024,334.0,0.0,690.0,item_cluster,rff,channel_permuted
+C4,H7,row_shuffled peers - actual peers,ibm-granite--granite-3.3-8b-instruct__rewardbench,3,,0.19310997725306833,0.19310997725306833,0.19310997725306833,512.0,511,142.0,0.0,369.0,item_cluster,krr,row_shuffled
+C4,H7,channel_permuted peers - actual peers,ibm-granite--granite-3.3-8b-instruct__rewardbench,3,,0.0,0.0,0.0,512.0,511,0.0,511.0,0.0,item_cluster,krr,channel_permuted
+C4,H7,row_shuffled peers - actual peers,ibm-granite--granite-3.3-8b-instruct__rewardbench,3,,0.20751109808195198,0.20751109808195198,0.20751109808195198,512.0,511,146.0,0.0,365.0,item_cluster,rff,row_shuffled
+C4,H7,channel_permuted peers - actual peers,ibm-granite--granite-3.3-8b-instruct__rewardbench,3,,0.0,0.0,0.0,512.0,511,0.0,511.0,0.0,item_cluster,rff,channel_permuted
+C5,H9,planted-bit information lower bound,Qwen--Qwen3.5-9B__mmlu_pro,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,convex,delta=0.03
+C5,H9,planted-bit information lower bound,Qwen--Qwen3.5-9B__mmlu_pro,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,rff,delta=0.03
+C5,H9,planted-bit information lower bound,Qwen--Qwen3.5-9B__mmlu_pro,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,krr,delta=0.03
+C5,H9,planted-bit information lower bound,Qwen--Qwen3.5-9B__hellaswag,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,convex,delta=0.03
+C5,H9,planted-bit information lower bound,Qwen--Qwen3.5-9B__hellaswag,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,rff,delta=0.03
+C5,H9,planted-bit information lower bound,Qwen--Qwen3.5-9B__hellaswag,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,krr,delta=0.03
+C5,H9,planted-bit information lower bound,Qwen--Qwen3.5-9B__rewardbench,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,convex,delta=0.03
+C5,H9,planted-bit information lower bound,Qwen--Qwen3.5-9B__rewardbench,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,rff,delta=0.03
+C5,H9,planted-bit information lower bound,Qwen--Qwen3.5-9B__rewardbench,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,krr,delta=0.03
+C5,H9,planted-bit information lower bound,google--gemma-4-12B-it__mmlu_pro,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,convex,delta=0.03
+C5,H9,planted-bit information lower bound,google--gemma-4-12B-it__mmlu_pro,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,rff,delta=0.03
+C5,H9,planted-bit information lower bound,google--gemma-4-12B-it__mmlu_pro,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,krr,delta=0.03
+C5,H9,planted-bit information lower bound,google--gemma-4-12B-it__hellaswag,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,convex,delta=0.03
+C5,H9,planted-bit information lower bound,google--gemma-4-12B-it__hellaswag,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,rff,delta=0.03
+C5,H9,planted-bit information lower bound,google--gemma-4-12B-it__hellaswag,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,krr,delta=0.03
+C5,H9,planted-bit information lower bound,google--gemma-4-12B-it__rewardbench,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,convex,delta=0.03
+C5,H9,planted-bit information lower bound,google--gemma-4-12B-it__rewardbench,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,rff,delta=0.03
+C5,H9,planted-bit information lower bound,google--gemma-4-12B-it__rewardbench,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,krr,delta=0.03
+C5,H9,planted-bit information lower bound,ibm-granite--granite-3.3-8b-instruct__mmlu_pro,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,convex,delta=0.03
+C5,H9,planted-bit information lower bound,ibm-granite--granite-3.3-8b-instruct__mmlu_pro,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,rff,delta=0.03
+C5,H9,planted-bit information lower bound,ibm-granite--granite-3.3-8b-instruct__mmlu_pro,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,krr,delta=0.03
+C5,H9,planted-bit information lower bound,ibm-granite--granite-3.3-8b-instruct__hellaswag,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,convex,delta=0.03
+C5,H9,planted-bit information lower bound,ibm-granite--granite-3.3-8b-instruct__hellaswag,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,rff,delta=0.03
+C5,H9,planted-bit information lower bound,ibm-granite--granite-3.3-8b-instruct__hellaswag,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,krr,delta=0.03
+C5,H9,planted-bit information lower bound,ibm-granite--granite-3.3-8b-instruct__rewardbench,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,convex,delta=0.03
+C5,H9,planted-bit information lower bound,ibm-granite--granite-3.3-8b-instruct__rewardbench,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,rff,delta=0.03
+C5,H9,planted-bit information lower bound,ibm-granite--granite-3.3-8b-instruct__rewardbench,3,16384,0.0,0.0,1.0,,128,,,,precommitted_world,krr,delta=0.03

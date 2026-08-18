@@ -1,0 +1,6 @@
+adapter,objects_in_C,objects_in_state,lambda_grid,q,decoder
+convex,"peer table, public transforms and seeds","weights, selected metadata and scales",17,"1,2,3",canonical bitstream decoder
+linear,"peer table, public transforms and seeds","weights, selected metadata and scales",17,"1,2,3",canonical bitstream decoder
+rff,"peer table, public transforms and seeds","weights, selected metadata and scales",17,"1,2,3",canonical bitstream decoder
+krr,"peer table, public transforms and seeds","weights, selected metadata and scales",17,"1,2,3",canonical bitstream decoder
+mlp,"peer table, public transforms and seeds","weights, selected metadata and scales",17,"1,2,3",canonical bitstream decoder
